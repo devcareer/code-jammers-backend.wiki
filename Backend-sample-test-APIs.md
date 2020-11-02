@@ -2,7 +2,9 @@
 
 This wiki will walk you through on how to test all the present APIs in <a href="https://github.com/devcareer/code-jammers-backend" target="_blank">code jammers backend</a> repo.
 
-KeyNote: The APIs are well validated. It's best to follow the error messages to get an understanding when something is not working as it should.
+KeyNote: The APIs are well-validated. It's best to follow the error messages to get an understanding when something is not working as it should.
+
+You can learn more about the project and how to get started here: https://github.com/devcareer/code-jammers-backend/blob/develop/README.md
 
 1. ### To sign up:<br>
    POST `http://localhost:3000/api/v1/users/signup`
