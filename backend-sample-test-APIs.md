@@ -27,3 +27,34 @@ A verification email will be sent to your email, open the email and click on the
 	"password": "123456"
 }
 ```
+3. ### To reset password:<br>
+   POST `http://localhost:3000/api/v1/users/recover`
+
+```
+{
+	"email": "funmi@gmail.com"
+}
+```
+Then in the email gotten, click on the `reset password` button and copy the link on the page.
+
+Then:
+    POST `http://localhost:3000<the copied link>`
+
+```
+{
+	"newPassword": "123456"
+}
+```
+
+4. ### To update profile:<br>
+   PATCH `http://localhost:3000/api/v1/user-profile`
+  - Authentication required after sign up/in: Bearer token
+  - Add the token gotten from sign up/in to the Bearer field of postman/insomnia
+
+```
+{
+    "firstName": "Ufuoma",
+    "lastName": "Ogodo",
+    "profilePicture": "https://www.instagram.com/_bellogo/"
+}
+```
