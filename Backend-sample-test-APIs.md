@@ -1,10 +1,8 @@
-**Welcome to the code-jammers-backend wiki!**
+## Welcome to the code-jammers-backend wiki!
 
 This wiki will walk you through on how to test all the present APIs in <a href="https://github.com/devcareer/code-jammers-backend" target="_blank">code jammers backend</a> repo.
 
-
-## Users
-
+KeyNote: The APIs are well validated. It's best to follow the error messages to get an understanding when something is not working as it should.
 
 1. ### To sign up:<br>
    POST `http://localhost:3000/api/v1/users/signup`
@@ -174,3 +172,38 @@ Then:
 
 17. ### For any user to get all states<br>
    GET `http://localhost:3000/api/v1/states`
+
+18. ### For an admin to add a tourist center<br>
+   POST `http://localhost:3000/api/v1/admin/tourist-center/:countryId`
+
+```
+{
+    "name": "Robben Island Museumm",
+    "location": "Cape Town",
+    "gallery": "https://www.fodors.com/assets/destinations/45/robben-island-prison-robben-island-cape-town-south-africa_main.jpg",
+    "about": "Robben Island is an island in Table Bay, 6.9 kilometres west of the coast of Bloubergstrand, north of Cape Town, South Africa. It takes its name from the Dutch word for seals, hence the Dutch/Afrikaans name Robbeneiland, which translates to Seal Island"
+}
+
+```
+
+19. ### For an admin to update a tourist center<br>
+   PATCH `http://localhost:3000/api/v1/admin/tourist-center/:tourist-centerId`
+
+```
+{
+    "name": "Robben Island Museum",
+    "location": "Cape Town",
+    "gallery": "https://www.fodors.com/assets/destinations/45/robben-island-prison-robben-island-cape-town-south-africa_main.jpg",
+    "about": "Robben Island is an island in Table Bay, 6.9 kilometres west of the coast of Bloubergstrand, north of Cape Town, South Africa. It takes its name from the Dutch word for seals, hence the Dutch/Afrikaans name Robbeneiland, which translates to Seal Island"
+}
+
+```
+
+20. ### For an admin to delete a tourist center<br>
+   DELETE `http://localhost:3000/api/v1/admin/tourist-center/:tourist-centerId`
+
+21. ### For an admin to get a tourist center<br>
+   GET `http://localhost:3000/api/v1/tourist-center/:tourist-centerId`
+
+22. ### For an admin to get a tourist center<br>
+   GET `http://localhost:3000/api/v1/tourist-centers`
