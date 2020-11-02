@@ -58,3 +58,23 @@ Then:
     "profilePicture": "https://www.instagram.com/_bellogo/"
 }
 ```
+
+5. ### To subscribe newsletter<br>
+   POST `http://localhost:3000/api/v1/newsletter/subscribe
+
+```
+{
+   "firstName": "Funmilayo",
+   "email": "funmi@gmail.com"
+}
+```
+
+6. ### To make an admin send newsletters<br>
+   POST `http://localhost:3000/api/v1/newsletter/subscribe
+
+```
+{
+   "firstName": "Funmilayo",
+   "email": "funmi@gmail.com"
+}
+```
