@@ -134,3 +134,22 @@ Then:
 
 12. ### For any user to get all countries<br>
    GET `http://localhost:3000/api/v1/countries`
+
+13. ### For an admin to add a state<br>
+   PATCH `http://localhost:3000/api/v1/admin/state/:countryId`
+  - Authentication required after sign up/in: Bearer token
+  - Make sure the sign in details are that of an admin, _you can check the seeders file in the database folder_
+  - Add the token gotten from sign up/in to the Bearer field of postman/insomnia
+
+
+```
+{
+     "nameOfCountry": "Togo",
+     "gallery": "https://image.shutterstock.com/image-illustration/togo-flag-silk-260nw-419363206.jpg",
+     "capital": "Lome",
+     "population": 205,
+     "officialLanguage": "English",
+     "region": "West Africa",
+     "currency": "CFA franc"
+}
+```
