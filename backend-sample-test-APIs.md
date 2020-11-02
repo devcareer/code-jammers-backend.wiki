@@ -60,7 +60,7 @@ Then:
 ```
 
 5. ### To subscribe to the newsletter<br>
-   POST `http://localhost:3000/api/v1/newsletter/subscribe
+   POST `http://localhost:3000/api/v1/newsletter/subscribe`
 
 ```
 {
