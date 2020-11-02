@@ -59,7 +59,7 @@ Then:
 }
 ```
 
-5. ### To subscribe newsletter<br>
+5. ### To subscribe to the newsletter<br>
    POST `http://localhost:3000/api/v1/newsletter/subscribe
 
 ```
@@ -70,11 +70,14 @@ Then:
 ```
 
 6. ### To make an admin send newsletters<br>
-   POST `http://localhost:3000/api/v1/newsletter/subscribe
+   POST `http://localhost:3000/api/v1/newsletter/admin/create_newsletter`
 
 ```
 {
-   "firstName": "Funmilayo",
-   "email": "funmi@gmail.com"
+    "title": "What is Lorem Ipsum?",
+    "message": "Lorem Ipsum is simply dummy text of the printing"
 }
 ```
+
+7. ### To unsubscribe from the newsletter<br>
+   GET `http://localhost:3000/api/v1/newsletter/unsubscribe/:email`
