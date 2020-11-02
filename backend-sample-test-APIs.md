@@ -71,6 +71,10 @@ Then:
 
 6. ### To make an admin send newsletters<br>
    POST `http://localhost:3000/api/v1/newsletter/admin/create_newsletter`
+  - Authentication required after sign up/in: Bearer token
+  - Make sure the sign in details are that of an admin, _you can check the seeders file in the database folder_
+  - Add the token gotten from sign up/in to the Bearer field of postman/insomnia
+
 
 ```
 {
