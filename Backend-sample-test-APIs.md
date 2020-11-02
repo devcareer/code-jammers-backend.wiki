@@ -201,9 +201,12 @@ Then:
 
 20. ### For an admin to delete a tourist center<br>
    DELETE `http://localhost:3000/api/v1/admin/tourist-center/:tourist-centerId`
+  - Authentication required after sign up/in: Bearer token
+  - Make sure the sign in details are that of an admin, _you can check the seeders file in the database folder_
+  - Add the token gotten from sign up/in to the Bearer field of postman/insomnia
 
 21. ### For any user to get a tourist center<br>
    GET `http://localhost:3000/api/v1/tourist-center/:tourist-centerId`
 
-22. ### For any user to get a tourist center<br>
+22. ### For any user to get all tourist centers<br>
    GET `http://localhost:3000/api/v1/tourist-centers`
