@@ -202,8 +202,8 @@ Then:
 20. ### For an admin to delete a tourist center<br>
    DELETE `http://localhost:3000/api/v1/admin/tourist-center/:tourist-centerId`
 
-21. ### For an admin to get a tourist center<br>
+21. ### For any user to get a tourist center<br>
    GET `http://localhost:3000/api/v1/tourist-center/:tourist-centerId`
 
-22. ### For an admin to get a tourist center<br>
+22. ### For any user to get a tourist center<br>
    GET `http://localhost:3000/api/v1/tourist-centers`
