@@ -177,6 +177,9 @@ Then:
 
 18. ### For an admin to add a tourist center<br>
    POST `http://localhost:3000/api/v1/admin/tourist-center/:countryId`
+  - Authentication required after sign up/in: Bearer token
+  - Make sure the sign in details are that of an admin, _you can check the seeders file in the database folder_
+  - Add the token gotten from sign up/in to the Bearer field of postman/insomnia
 
 ```
 {
@@ -190,6 +193,9 @@ Then:
 
 19. ### For an admin to update a tourist center<br>
    PATCH `http://localhost:3000/api/v1/admin/tourist-center/:tourist-centerId`
+  - Authentication required after sign up/in: Bearer token
+  - Make sure the sign in details are that of an admin, _you can check the seeders file in the database folder_
+  - Add the token gotten from sign up/in to the Bearer field of postman/insomnia
 
 ```
 {
@@ -212,3 +218,51 @@ Then:
 
 22. ### For any user to get all tourist centers<br>
    GET `http://localhost:3000/api/v1/tourist-centers`
+
+23. ### For an admin to add an ethnic group<br>
+   POST `http://localhost:3000/api/v1/admin/ethnic-group/:countryId`
+  - Authentication required after sign up/in: Bearer token
+  - Make sure the sign in details are that of an admin, _you can check the seeders file in the database folder_
+  - Add the token gotten from sign up/in to the Bearer field of postman/insomnia
+
+```
+{
+            "name": "Igbo",
+            "festivals": "New Yamm Festival",
+            "dressing": "In the old days, some Igbo women celebrated their feast in ekwerike clothing. In other words, they tied thick fabric around their waist. Others preferred painting their bodies with ufle, nzu, edo, uri and other colored ornaments (instead of wearing clothing) and decorating their waist with bead accessories.",
+            "language": "Igbo",
+            "gallery": "https://unsplash.com/photos/eS_aZA5S42Y",
+            "culturalPractices": "The Igbo people have a traditional religious belief that there is one creator, called ‘Chineke’ or ‘Chukwu’. The creator can be approached through many other deities and spirits in the form of natural objects, most commonly through the god of thunder called ‘Amadioha’."
+}
+```
+
+24. ### For an admin to update an ethnic group<br>
+   PATCH `http://localhost:3000/api/v1/admin/ethnic-group/:countryId`
+  - Authentication required after sign up/in: Bearer token
+  - Make sure the sign in details are that of an admin, _you can check the seeders file in the database folder_
+  - Add the token gotten from sign up/in to the Bearer field of postman/insomnia
+
+```
+{
+            "name": "Igbo",
+            "festivals": "New Yam Festival",
+            "dressing": "In the old days, some Igbo women celebrated their feast in ekwerike clothing. In other words, they tied thick fabric around their waist. Others preferred painting their bodies with ufle, nzu, edo, uri and other colored ornaments (instead of wearing clothing) and decorating their waist with bead accessories.",
+            "language": "Igbo",
+            "gallery": "https://unsplash.com/photos/eS_aZA5S42Y",
+            "culturalPractices": "The Igbo people have a traditional religious belief that there is one creator, called ‘Chineke’ or ‘Chukwu’. The creator can be approached through many other deities and spirits in the form of natural objects, most commonly through the god of thunder called ‘Amadioha’."
+}
+```
+
+25. ### For an admin to delete an ethnic group<br>
+   DELETE `http://localhost:3000/api/v1/admin/ethnic-group/:countryId`
+  - Authentication required after sign up/in: Bearer token
+  - Make sure the sign in details are that of an admin, _you can check the seeders file in the database folder_
+  - Add the token gotten from sign up/in to the Bearer field of postman/insomnia
+
+26. ### For any user to get an ethnic group<br>
+   GET `http://localhost:3000/api/v1/ethnic-group/:ethnic-group-id`
+
+27. ### For any user to get all ethnic groups<br>
+   GET `http://localhost:3000/api/v1/ethnic-groups`
+ 
+ 
