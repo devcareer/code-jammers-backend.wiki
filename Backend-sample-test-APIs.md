@@ -265,4 +265,44 @@ Then:
 27. ### For any user to get all ethnic groups<br>
    GET `http://localhost:3000/api/v1/ethnic-groups`
  
+28. ### For an admin to add a type of food<br>
+   POST `http://localhost:3000/api/v1/admin/food:countryId`
+  - Authentication required after sign up/in: Bearer token
+  - Make sure the sign in details are that of an admin, _you can check the seeders file in the database folder_
+  - Add the token gotten from sign up/in to the Bearer field of postman/insomnia
+
+```
+{
+    "foodName": "Nsh",
+    "methodOfPreparation": "Nshima is the staple carbohydrate of Zambia. It is made from corn that is processed into a fine white powder called ‘mealie meal’. It is cooked by mixing the corn meal with water which is brought to the boil as porridge (similar to grits). More cornmeal is added until it develops a thicker texture. The cornmeal can be substituted for cassava, sorghum and millet. Nshima is served with a protein (usually meat or fish) and one or two vegetables. Nshima can be enjoyed at any of the many traditional restaurants in Zambia as well as at boutique hotels.",
+    "gallery":"https://images.unsplash.com/photo-1482049016688-2d3e1b311543?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=500&q=60"
+}
+```
+
+29. ### For an admin to update a type of food<br>
+   PATCH `http://localhost:3000/api/v1/admin/food/:countryId`
+  - Authentication required after sign up/in: Bearer token
+  - Make sure the sign in details are that of an admin, _you can check the seeders file in the database folder_
+  - Add the token gotten from sign up/in to the Bearer field of postman/insomnia
+
+```
+{
+    "foodName": "Nsh",
+    "methodOfPreparation": "Nshima is the staple carbohydrate of Zambia. It is made from corn that is processed into a fine white powder called ‘mealie meal’. It is cooked by mixing the corn meal with water which is brought to the boil as porridge (similar to grits). More cornmeal is added until it develops a thicker texture. The cornmeal can be substituted for cassava, sorghum and millet. Nshima is served with a protein (usually meat or fish) and one or two vegetables. Nshima can be enjoyed at any of the many traditional restaurants in Zambia as well as at boutique hotels. ",
+    "gallery":"https://images.unsplash.com/photo-1482049016688-2d3e1b311543?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=500&q=60"
+}
+```
+
+30. ### For an admin to delete a type of food<br>
+   DELETE `http://localhost:3000/api/v1/admin/ethnic-group/:countryId`
+  - Authentication required after sign up/in: Bearer token
+  - Make sure the sign in details are that of an admin, _you can check the seeders file in the database folder_
+  - Add the token gotten from sign up/in to the Bearer field of postman/insomnia
+
+31. ### For any user to get a type of food<br>
+   GET `http://localhost:3000/api/v1/food/:food-id`
+
+32. ### For any user to get all types of foods<br>
+   GET `http://localhost:3000/api/v1/food`
+ 
  
