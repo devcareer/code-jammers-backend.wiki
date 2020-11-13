@@ -300,9 +300,52 @@ Then:
   - Add the token gotten from sign up/in to the Bearer field of postman/insomnia
 
 31. ### For any user to get a type of food<br>
-   GET `http://localhost:3000/api/v1/food/:food-id`
+   GET `http://localhost:3000/api/v1/food/:foodId`
 
 32. ### For any user to get all types of foods<br>
    GET `http://localhost:3000/api/v1/food`
  
- 
+33. ### For an admin to add a historical fact<br>
+   POST `http://localhost:3000/api/v1/admin/historical-food/:countryId`
+  - Authentication required after sign up/in: Bearer token
+  - Make sure the sign in details are that of an admin, _you can check the seeders file in the database folder_
+  - Add the token gotten from sign up/in to the Bearer field of postman/insomnia
+
+```
+{
+  "location": "Lekki",
+  "about": "Write anything about Lekki here",
+  "gallery": "put gallery URL here"
+ }
+
+```
+
+34. ### For an admin to update a historical fact<br>
+   PATCH `http://localhost:3000/api/v1/admin/historical-food/:countryId`
+  - Authentication required after sign up/in: Bearer token
+  - Make sure the sign in details are that of an admin, _you can check the seeders file in the database folder_
+  - Add the token gotten from sign up/in to the Bearer field of postman/insomnia
+
+```
+{
+  "location": "Lekki",
+  "about": "Write anything about Lekki here",
+  "gallery": "put gallery URL here"
+ }
+
+```
+
+35. ### For an admin to delete a historical fact<br>
+   DELETE `http://localhost:3000/api/v1/admin/historical-food/:countryId`
+  - Authentication required after sign up/in: Bearer token
+  - Make sure the sign in details are that of an admin, _you can check the seeders file in the database folder_
+  - Add the token gotten from sign up/in to the Bearer field of postman/insomnia
+
+36. ### For anyone to get a historical fact<br>
+   GET `http://localhost:3000/api/v1/historical-food/:historicalFactId`
+
+37. ### For anyone to get all historical facts<br>
+   GET `http://localhost:3000/api/v1/historical-fact`
+
+38. ### For anyone to get all historical facts by location<br>
+   GET `http://localhost:3000/api/v1/historical-fact/location/:locationName`
