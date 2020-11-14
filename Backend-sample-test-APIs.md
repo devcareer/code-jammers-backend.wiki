@@ -394,3 +394,15 @@ Then:
   - Authentication required after sign up/in: Bearer token
   - Make sure the sign in details are that of any user, _you can check the seeders file in the database folder_
   - Add the token gotten from sign up/in to the Bearer field of postman/insomnia
+
+44. ### For an admin to deactivate a user<be>
+    POST `http://localhost:3000/api/v1/admin/deactivate-user/:<user-id>`
+  - Authentication required after sign up/in: Bearer token
+  - Make sure the sign in details are that of an admin, _you can check the seeders file in the database folder_
+  - Add the token gotten from sign up/in to the Bearer field of postman/insomnia
+
+45. ### For an admin to activate a user<be>
+    POST `http://localhost:3000/api/v1/admin/activate-user/:<user-id>`
+  - Authentication required after sign up/in: Bearer token
+  - Make sure the sign in details are that of an admin, _you can check the seeders file in the database folder_
+  - Add the token gotten from sign up/in to the Bearer field of postman/insomnia
