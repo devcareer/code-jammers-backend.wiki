@@ -342,10 +342,55 @@ Then:
   - Add the token gotten from sign up/in to the Bearer field of postman/insomnia
 
 36. ### For anyone to get a historical fact<be>
-    GET `http://localhost:3000/api/v1/historical-food/:historicalFactId`
+    GET `http://localhost:3000/api/v1/historical-fact/:historicalFactId`
 
 37. ### For anyone to get all historical facts<be>
     GET `http://localhost:3000/api/v1/historical-fact`
 
 38. ### For anyone to get all historical facts by location<be>
     GET `http://localhost:3000/api/v1/historical-fact/location/:locationName`
+
+39. ### For a user to add a comment<be>
+    POST `http://localhost:3000/api/v1/comment`
+  - Authentication required after sign up/in: Bearer token
+  - Make sure the sign in details are that of any user, _you can check the seeders file in the database folder_
+  - Add the token gotten from sign up/in to the Bearer field of postman/insomnia
+
+```
+{
+  "comment": "I love this place in Lekki, I was there in...",
+  "relatedId": "<the-related-id>"
+ }
+```
+
+40. ### For a user to get one comment<be>
+    GET `http://localhost:3000/api/v1/comment/<comment-id>`
+  - Authentication required after sign up/in: Bearer token
+  - Make sure the sign in details are that of any user, _you can check the seeders file in the database folder_
+  - Add the token gotten from sign up/in to the Bearer field of postman/insomnia
+
+
+41. ### For a user to get all comments<be>
+    GET `http://localhost:3000/api/v1/comments`
+  - Authentication required after sign up/in: Bearer token
+  - Make sure the sign in details are that of any user, _you can check the seeders file in the database folder_
+  - Add the token gotten from sign up/in to the Bearer field of postman/insomnia
+
+42. ### For a user to update a comment<be>
+    PATCH `http://localhost:3000/api/v1/comment/<comment-id>`
+  - Authentication required after sign up/in: Bearer token
+  - Make sure the sign in details are that of any user, _you can check the seeders file in the database folder_
+  - Add the token gotten from sign up/in to the Bearer field of postman/insomnia
+
+```
+{
+  "comment": "I love this place in Lekki, I was there in March this year.",
+  "relatedId": "<the-related-id>"
+ }
+```
+
+43. ### For a user to delete a comment<be>
+    DELETE `http://localhost:3000/api/v1/comment/<comment-id>`
+  - Authentication required after sign up/in: Bearer token
+  - Make sure the sign in details are that of any user, _you can check the seeders file in the database folder_
+  - Add the token gotten from sign up/in to the Bearer field of postman/insomnia
