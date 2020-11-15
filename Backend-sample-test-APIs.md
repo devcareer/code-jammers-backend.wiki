@@ -351,15 +351,14 @@ Then:
     GET `http://localhost:3000/api/v1/historical-fact/location/:locationName`
 
 39. ### For a user to add a comment<be>
-    POST `http://localhost:3000/api/v1/comment`
+    POST `http://localhost:3000/api/v1/comment/:related-id`
   - Authentication required after sign up/in: Bearer token
   - Make sure the sign in details are that of any user, _you can check the seeders file in the database folder_
   - Add the token gotten from sign up/in to the Bearer field of postman/insomnia
 
 ```
 {
-  "comment": "I love this place in Lekki, I was there in...",
-  "relatedId": "<the-related-id>"
+  "comment": "I love this place in Lekki, I was there in..."
  }
 ```
 
