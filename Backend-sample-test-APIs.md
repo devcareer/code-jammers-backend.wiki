@@ -59,7 +59,14 @@ Then:
 }
 ```
 
-5. ### To subscribe to the newsletter<br>
+5. ### To sign up with google<be>
+       `http://localhost:3000/api/v1/auth/google/signup`
+
+6. ### To sign in with google<be>
+       `http://localhost:3000/api/v1/auth/google/signin`
+
+
+7. ### To subscribe to the newsletter<br>
    POST `http://localhost:3000/api/v1/newsletter/subscribe`
 
 ```
@@ -69,7 +76,7 @@ Then:
 }
 ```
 
-6. ### To make an admin send newsletters<br>
+8. ### To make an admin send newsletters<br>
    POST `http://localhost:3000/api/v1/newsletter/admin/create_newsletter`
   - Authentication required after sign up/in: Bearer token
   - Make sure the sign in details are that of an admin, _you can check the seeders file in the database folder_
@@ -83,10 +90,10 @@ Then:
 }
 ```
 
-7. ### To unsubscribe from the newsletter<br>
+9. ### To unsubscribe from the newsletter<br>
    GET `http://localhost:3000/api/v1/newsletter/unsubscribe/:email`
 
-8. ### For an admin to add a country<br>
+10. ### For an admin to add a country<br>
    POST `http://localhost:3000/api/v1/admin/country`
   - Authentication required after sign up/in: Bearer token
   - Make sure the sign in details are that of an admin, _you can check the seeders file in the database folder_
@@ -104,7 +111,7 @@ Then:
      "currency": "CFA franc"
 }
 ```
-9. ### For an admin to update a country<br>
+11. ### For an admin to update a country<br>
     PATCH `http://localhost:3000/api/v1/admin/country/:countryId`
   - Authentication required after sign up/in: Bearer token
   - Make sure the sign in details are that of an admin, _you can check the seeders file in the database folder_
@@ -123,19 +130,19 @@ Then:
 }
 ```
 
-10. ### For an admin to delete a country<br>
+12. ### For an admin to delete a country<br>
     DELETE `http://localhost:3000/api/v1/admin/country/:countryId`
   - Authentication required after sign up/in: Bearer token
   - Make sure the sign in details are that of an admin, _you can check the seeders file in the database folder_
   - Add the token gotten from sign up/in to the Bearer field of postman/insomnia
 
-11. ### For any user to get a country<be>
+13. ### For any user to get a country<be>
     GET `http://localhost:3000/api/v1/country/:countryId`
 
-12. ### For any user to get all countries<br>
+14. ### For any user to get all countries<br>
     GET `http://localhost:3000/api/v1/countries`
 
-13. ### For an admin to add a state<be>
+15. ### For an admin to add a state<be>
     POST `http://localhost:3000/api/v1/admin/state/:countryId`
   - Authentication required after sign up/in: Bearer token
   - Make sure the sign in details are that of an admin, _you can check the seeders file in the database folder_
@@ -149,7 +156,7 @@ Then:
 }
 ```
 
-14. ### For an admin to update a state<br>
+16. ### For an admin to update a state<br>
     PATCH `http://localhost:3000/api/v1/admin/state/:stateId`
   - Authentication required after sign up/in: Bearer token
   - Make sure the sign in details are that of an admin, _you can check the seeders file in the database folder_
@@ -163,19 +170,19 @@ Then:
 }
 ```
 
-15. ### For an admin to delete a state<br>
+17. ### For an admin to delete a state<br>
     DELETE `http://localhost:3000/api/v1/admin/state/:stateId`
   - Authentication required after sign up/in: Bearer token
   - Make sure the sign in details are that of an admin, _you can check the seeders file in the database folder_
   - Add the token gotten from sign up/in to the Bearer field of postman/insomnia
 
-16. ### For any user to get a state<br>
+18. ### For any user to get a state<br>
     GET `http://localhost:3000/api/v1/state/:stateId`
 
-17. ### For any user to get all states<be>
+19. ### For any user to get all states<be>
     GET `http://localhost:3000/api/v1/states`
 
-18. ### For an admin to add a tourist center<br>
+20. ### For an admin to add a tourist center<br>
     POST `http://localhost:3000/api/v1/admin/tourist-center/:countryId`
   - Authentication required after sign up/in: Bearer token
   - Make sure the sign in details are that of an admin, _you can check the seeders file in the database folder_
@@ -191,7 +198,7 @@ Then:
 
 ```
 
-19. ### For an admin to update a tourist center<br>
+21. ### For an admin to update a tourist center<br>
     PATCH `http://localhost:3000/api/v1/admin/tourist-center/:tourist-centerId`
   - Authentication required after sign up/in: Bearer token
   - Make sure the sign in details are that of an admin, _you can check the seeders file in the database folder_
@@ -207,19 +214,19 @@ Then:
 
 ```
 
-20. ### For an admin to delete a tourist center<br>
+22. ### For an admin to delete a tourist center<br>
     DELETE `http://localhost:3000/api/v1/admin/tourist-center/:tourist-centerId`
   - Authentication required after sign up/in: Bearer token
   - Make sure the sign in details are that of an admin, _you can check the seeders file in the database folder_
   - Add the token gotten from sign up/in to the Bearer field of postman/insomnia
 
-21. ### For any user to get a tourist center<br>
+23. ### For any user to get a tourist center<br>
     GET `http://localhost:3000/api/v1/tourist-center/:tourist-centerId`
 
-22. ### For any user to get all tourist centers<br>
+24. ### For any user to get all tourist centers<br>
     GET `http://localhost:3000/api/v1/tourist-centers`
 
-23. ### For an admin to add an ethnic group<br>
+25. ### For an admin to add an ethnic group<br>
     POST `http://localhost:3000/api/v1/admin/ethnic-group/:countryId`
   - Authentication required after sign up/in: Bearer token
   - Make sure the sign in details are that of an admin, _you can check the seeders file in the database folder_
@@ -236,7 +243,7 @@ Then:
 }
 ```
 
-24. ### For an admin to update an ethnic group<br>
+26. ### For an admin to update an ethnic group<br>
     PATCH `http://localhost:3000/api/v1/admin/ethnic-group/:countryId`
   - Authentication required after sign up/in: Bearer token
   - Make sure the sign in details are that of an admin, _you can check the seeders file in the database folder_
@@ -253,19 +260,19 @@ Then:
 }
 ```
 
-25. ### For an admin to delete an ethnic group<be>
+27. ### For an admin to delete an ethnic group<be>
     DELETE `http://localhost:3000/api/v1/admin/ethnic-group/:countryId`
   - Authentication required after sign up/in: Bearer token
   - Make sure the sign in details are that of an admin, _you can check the seeders file in the database folder_
   - Add the token gotten from sign up/in to the Bearer field of postman/insomnia
 
-26. ### For any user to get an ethnic group<be>
+28. ### For any user to get an ethnic group<be>
     GET `http://localhost:3000/api/v1/ethnic-group/:ethnic-group-id`
 
-27. ### For any user to get all ethnic groups<be>
+29. ### For any user to get all ethnic groups<be>
     GET `http://localhost:3000/api/v1/ethnic-groups`
  
-28. ### For an admin to add a type of food<be>
+30. ### For an admin to add a type of food<be>
     POST `http://localhost:3000/api/v1/admin/food:countryId`
   - Authentication required after sign up/in: Bearer token
   - Make sure the sign in details are that of an admin, _you can check the seeders file in the database folder_
@@ -279,7 +286,7 @@ Then:
 }
 ```
 
-29. ### For an admin to update a type of food<br>
+31. ### For an admin to update a type of food<br>
     PATCH `http://localhost:3000/api/v1/admin/food/:countryId`
   - Authentication required after sign up/in: Bearer token
   - Make sure the sign in details are that of an admin, _you can check the seeders file in the database folder_
@@ -293,19 +300,19 @@ Then:
 }
 ```
 
-30. ### For an admin to delete a type of food<br>
+32. ### For an admin to delete a type of food<br>
     DELETE `http://localhost:3000/api/v1/admin/food/:countryId`
   - Authentication required after sign up/in: Bearer token
   - Make sure the sign in details are that of an admin, _you can check the seeders file in the database folder_
   - Add the token gotten from sign up/in to the Bearer field of postman/insomnia
 
-31. ### For any user to get a type of food<br>
+33. ### For any user to get a type of food<br>
     GET `http://localhost:3000/api/v1/food/:foodId`
 
-32. ### For any user to get all types of foods<be>
+34. ### For any user to get all types of foods<be>
     GET `http://localhost:3000/api/v1/food`
  
-33. ### For an admin to add a historical fact<be>
+35. ### For an admin to add a historical fact<be>
     POST `http://localhost:3000/api/v1/admin/historical-food/:countryId`
   - Authentication required after sign up/in: Bearer token
   - Make sure the sign in details are that of an admin, _you can check the seeders file in the database folder_
@@ -320,7 +327,7 @@ Then:
 
 ```
 
-34. ### For an admin to update a historical fact<be>
+36. ### For an admin to update a historical fact<be>
     PATCH `http://localhost:3000/api/v1/admin/historical-food/:countryId`
   - Authentication required after sign up/in: Bearer token
   - Make sure the sign in details are that of an admin, _you can check the seeders file in the database folder_
@@ -335,22 +342,22 @@ Then:
 
 ```
 
-35. ### For an admin to delete a historical fact<be>
+37. ### For an admin to delete a historical fact<be>
     DELETE `http://localhost:3000/api/v1/admin/historical-food/:countryId`
   - Authentication required after sign up/in: Bearer token
   - Make sure the sign in details are that of an admin, _you can check the seeders file in the database folder_
   - Add the token gotten from sign up/in to the Bearer field of postman/insomnia
 
-36. ### For anyone to get a historical fact<be>
+38. ### For anyone to get a historical fact<be>
     GET `http://localhost:3000/api/v1/historical-fact/:historicalFactId`
 
-37. ### For anyone to get all historical facts<be>
+39. ### For anyone to get all historical facts<be>
     GET `http://localhost:3000/api/v1/historical-fact`
 
-38. ### For anyone to get all historical facts by location<be>
+40. ### For anyone to get all historical facts by location<be>
     GET `http://localhost:3000/api/v1/historical-fact/location/:locationName`
 
-39. ### For a user to add a comment<be>
+41. ### For a user to add a comment<be>
     POST `http://localhost:3000/api/v1/comment/:related-id`
   - Authentication required after sign up/in: Bearer token
   - Make sure the sign in details are that of any user, _you can check the seeders file in the database folder_
@@ -362,20 +369,20 @@ Then:
  }
 ```
 
-40. ### For a user to get one comment<be>
+42. ### For a user to get one comment<be>
     GET `http://localhost:3000/api/v1/comment/<comment-id>`
   - Authentication required after sign up/in: Bearer token
   - Make sure the sign in details are that of any user, _you can check the seeders file in the database folder_
   - Add the token gotten from sign up/in to the Bearer field of postman/insomnia
 
 
-41. ### For a user to get all comments<be>
+43. ### For a user to get all comments<be>
     GET `http://localhost:3000/api/v1/comments`
   - Authentication required after sign up/in: Bearer token
   - Make sure the sign in details are that of any user, _you can check the seeders file in the database folder_
   - Add the token gotten from sign up/in to the Bearer field of postman/insomnia
 
-42. ### For a user to update a comment<be>
+44. ### For a user to update a comment<be>
     PATCH `http://localhost:3000/api/v1/comment/<comment-id>`
   - Authentication required after sign up/in: Bearer token
   - Make sure the sign in details are that of any user, _you can check the seeders file in the database folder_
@@ -388,19 +395,19 @@ Then:
  }
 ```
 
-43. ### For a user to delete a comment<be>
+45. ### For a user to delete a comment<be>
     DELETE `http://localhost:3000/api/v1/comment/<comment-id>`
   - Authentication required after sign up/in: Bearer token
   - Make sure the sign in details are that of any user, _you can check the seeders file in the database folder_
   - Add the token gotten from sign up/in to the Bearer field of postman/insomnia
 
-44. ### For an admin to deactivate a user<be>
+46. ### For an admin to deactivate a user<be>
     POST `http://localhost:3000/api/v1/admin/deactivate-user/:<user-id>`
   - Authentication required after sign up/in: Bearer token
   - Make sure the sign in details are that of an admin, _you can check the seeders file in the database folder_
   - Add the token gotten from sign up/in to the Bearer field of postman/insomnia
 
-45. ### For an admin to activate a user<be>
+47. ### For an admin to activate a user<be>
     POST `http://localhost:3000/api/v1/admin/activate-user/:<user-id>`
   - Authentication required after sign up/in: Bearer token
   - Make sure the sign in details are that of an admin, _you can check the seeders file in the database folder_
