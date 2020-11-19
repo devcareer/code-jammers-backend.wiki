@@ -60,10 +60,10 @@ Then:
 ```
 
 5. ### To sign up with google<be>
-       `http://localhost:3000/api/v1/auth/google/signup`
+       http://localhost:3000/api/v1/auth/google/signup
 
 6. ### To sign in with google<be>
-       `http://localhost:3000/api/v1/auth/google/signin`
+       http://localhost:3000/api/v1/auth/google/signin
 
 
 7. ### To subscribe to the newsletter<br>
