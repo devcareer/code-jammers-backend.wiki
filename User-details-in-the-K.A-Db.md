@@ -22,7 +22,7 @@
 ```
 
 {
-   "email": "godspower.com",
+   "email": "godspower@gmail.com",
    "password": "12345"
 }
 ```
