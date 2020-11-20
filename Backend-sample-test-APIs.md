@@ -227,7 +227,7 @@ Then:
     GET `http://localhost:3000/api/v1/tourist-centers`
 
 25. ### For an admin to add an ethnic group<br>
-    POST `http://localhost:3000/api/v1/admin/ethnic-group/:countryId`
+    POST `http://localhost:3000/api/v1/admin/ethnic-group/:ethnic-group-Id`
   - Authentication required after sign up/in: Bearer token
   - Make sure the sign in details are that of an admin, _you can check the seeders file in the database folder_
   - Add the token gotten from sign up/in to the Bearer field of postman/insomnia
@@ -244,7 +244,7 @@ Then:
 ```
 
 26. ### For an admin to update an ethnic group<br>
-    PATCH `http://localhost:3000/api/v1/admin/ethnic-group/:countryId`
+    PATCH `http://localhost:3000/api/v1/admin/ethnic-group/:ethnic-group-Id`
   - Authentication required after sign up/in: Bearer token
   - Make sure the sign in details are that of an admin, _you can check the seeders file in the database folder_
   - Add the token gotten from sign up/in to the Bearer field of postman/insomnia
@@ -261,7 +261,7 @@ Then:
 ```
 
 27. ### For an admin to delete an ethnic group<be>
-    DELETE `http://localhost:3000/api/v1/admin/ethnic-group/:countryId`
+    DELETE `http://localhost:3000/api/v1/admin/ethnic-group/:ethnic-group-Id`
   - Authentication required after sign up/in: Bearer token
   - Make sure the sign in details are that of an admin, _you can check the seeders file in the database folder_
   - Add the token gotten from sign up/in to the Bearer field of postman/insomnia
@@ -273,7 +273,7 @@ Then:
     GET `http://localhost:3000/api/v1/ethnic-groups`
  
 30. ### For an admin to add a type of food<be>
-    POST `http://localhost:3000/api/v1/admin/food:countryId`
+    POST `http://localhost:3000/api/v1/admin/food/:food-Id`
   - Authentication required after sign up/in: Bearer token
   - Make sure the sign in details are that of an admin, _you can check the seeders file in the database folder_
   - Add the token gotten from sign up/in to the Bearer field of postman/insomnia
@@ -287,7 +287,7 @@ Then:
 ```
 
 31. ### For an admin to update a type of food<br>
-    PATCH `http://localhost:3000/api/v1/admin/food/:countryId`
+    PATCH `http://localhost:3000/api/v1/admin/food/:food-Id`
   - Authentication required after sign up/in: Bearer token
   - Make sure the sign in details are that of an admin, _you can check the seeders file in the database folder_
   - Add the token gotten from sign up/in to the Bearer field of postman/insomnia
@@ -301,19 +301,19 @@ Then:
 ```
 
 32. ### For an admin to delete a type of food<br>
-    DELETE `http://localhost:3000/api/v1/admin/food/:countryId`
+    DELETE `http://localhost:3000/api/v1/admin/food/::food-Id`
   - Authentication required after sign up/in: Bearer token
   - Make sure the sign in details are that of an admin, _you can check the seeders file in the database folder_
   - Add the token gotten from sign up/in to the Bearer field of postman/insomnia
 
 33. ### For any user to get a type of food<br>
-    GET `http://localhost:3000/api/v1/food/:foodId`
+    GET `http://localhost:3000/api/v1/food/:food-Id`
 
 34. ### For any user to get all types of foods<be>
     GET `http://localhost:3000/api/v1/food`
  
 35. ### For an admin to add a historical fact<be>
-    POST `http://localhost:3000/api/v1/admin/historical-food/:countryId`
+    POST `http://localhost:3000/api/v1/admin/historical-food/:historical-fact-Id`
   - Authentication required after sign up/in: Bearer token
   - Make sure the sign in details are that of an admin, _you can check the seeders file in the database folder_
   - Add the token gotten from sign up/in to the Bearer field of postman/insomnia
@@ -328,7 +328,7 @@ Then:
 ```
 
 36. ### For an admin to update a historical fact<be>
-    PATCH `http://localhost:3000/api/v1/admin/historical-food/:countryId`
+    PATCH `http://localhost:3000/api/v1/admin/historical-food/:historical-fact-Id`
   - Authentication required after sign up/in: Bearer token
   - Make sure the sign in details are that of an admin, _you can check the seeders file in the database folder_
   - Add the token gotten from sign up/in to the Bearer field of postman/insomnia
@@ -343,13 +343,13 @@ Then:
 ```
 
 37. ### For an admin to delete a historical fact<be>
-    DELETE `http://localhost:3000/api/v1/admin/historical-food/:countryId`
+    DELETE `http://localhost:3000/api/v1/admin/historical-food/:historical-fact-Id`
   - Authentication required after sign up/in: Bearer token
   - Make sure the sign in details are that of an admin, _you can check the seeders file in the database folder_
   - Add the token gotten from sign up/in to the Bearer field of postman/insomnia
 
 38. ### For anyone to get a historical fact<be>
-    GET `http://localhost:3000/api/v1/historical-fact/:historicalFactId`
+    GET `http://localhost:3000/api/v1/historical-fact/:historical-fact-Id`
 
 39. ### For anyone to get all historical facts<be>
     GET `http://localhost:3000/api/v1/historical-fact`
