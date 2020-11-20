@@ -412,3 +412,45 @@ Then:
   - Authentication required after sign up/in: Bearer token
   - Make sure the sign in details are that of an admin, _you can check the seeders file in the database folder_
   - Add the token gotten from sign up/in to the Bearer field of postman/insomnia
+
+48. ### For an admin to add music<be>
+    POST `http://localhost:3000/api/v1/admin/music/:music-id`
+  - Authentication required after sign up/in: Bearer token
+  - Make sure the sign in details are that of any user, _you can check the seeders file in the database folder_
+  - Add the token gotten from sign up/in to the Bearer field of postman/insomnia
+
+```
+{
+    "category": "Afrobeat",
+    "gallery": "https://s3.amazonaws.com/allaboutjazz/photos/a_large/14527396bb98bcb8b452e1a422196975.jpg",
+    "information": "Afrobeat is a music genre which involves the combination of elements of West African musical styles such as fuji music, Yoruba, and highlife with American funk and jazz influences, with a focus on chanted vocals, complex intersecting rhythms, and percussion. "
+}
+```
+
+49. ### For an admin to update music<be>
+    PATCH `http://localhost:3000/api/v1/admin/music/:music-id`
+  - Authentication required after sign up/in: Bearer token
+  - Make sure the sign in details are that of any user, _you can check the seeders file in the database folder_
+  - Add the token gotten from sign up/in to the Bearer field of postman/insomnia
+
+```
+{
+    "category": "Afrobeat",
+    "gallery": "https://s3.amazonaws.com/allaboutjazz/photos/a_large/14527396bb98bcb8b452e1a422196975.jpg",
+    "information": "Afrobeat is a music genre which involves the combination of elements of West African musical styles such as fuji music, Yoruba, and highlife with American funk and jazz influences, with a focus on chanted vocals, complex intersecting rhythms, and percussion. "
+}
+```
+
+50. ### For an admin to delete music<be>
+    DELETE `http://localhost:3000/api/v1/admin/music/:music-id`
+  - Authentication required after sign up/in: Bearer token
+  - Make sure the sign in details are that of any user, _you can check the seeders file in the database folder_
+  - Add the token gotten from sign up/in to the Bearer field of postman/insomnia
+
+51. ### For any user to get music<be>
+    GET `http://localhost:3000/api/v1/music/:music-id`
+
+52. ### For any user to get all musics<be>
+    GET `http://localhost:3000/api/v1/music`
+ 
+ 
